@@ -31,3 +31,4 @@ output "cloudfront_hosted_zone_id" {
   description = "CloudFront hosted zone ID"
   value       = aws_cloudfront_distribution.website.hosted_zone_id
 }
+
