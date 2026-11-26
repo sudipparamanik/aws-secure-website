@@ -4,10 +4,6 @@ A secure and scalable static website hosting solution built on **Amazon S3, Amaz
 
 This project demonstrates how to deploy a static website on AWS using Infrastructure as Code (IaC), configure secure content delivery, enable HTTPS, and monitor infrastructure performance.
 
-## 🏗️ Architecture
-
-![AWS Architecture](docs/architecture.png)
-
 ### Architecture Flow
 
 1. A user requests the website through a web browser.
